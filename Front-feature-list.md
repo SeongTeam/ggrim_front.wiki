@@ -11,3 +11,5 @@
 ## using web service
 1. fotor
 [motor](https://www.fotor.com/)
+2. make .gif file
+[gif](https://www.immersity.ai/)
